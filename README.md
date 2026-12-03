@@ -6,7 +6,7 @@ is static files.
 
 ## Develop
 
-Node 24 and pnpm 12.
+Node 26 and pnpm 12.
 
 ```sh
 pnpm install

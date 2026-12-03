@@ -8,7 +8,7 @@ This site is a template. Replace its name, home page, and these pages with your 
 
 ## Requirements
 
-Node 24 and pnpm 12.
+Node 26 and pnpm 12.
 
 ## Run it
 
